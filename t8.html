@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đổi độ C sang độ F</title>
+</head>
+<body>
+
+    <h2>Chuyển đổi nhiệt độ</h2>
+
+    
+    <input type="number" id="celsius" placeholder="Nhập độ C">
+
+    
+    <button onclick="convert()">Chuyển đổi</button>
+
+    
+    <p>Độ F: <span id="result"></span></p>
+
+    <script>
+        
+        function celsiusToFahrenheit(c) {
+            const f = c * 1.8 + 32;
+            return f.toFixed(2); 
+        }
+
+        
+        function convert() {
+            const c = document.getElementById("celsius").value;
+            const f = celsiusToFahrenheit(c);
+            document.getElementById("result").textContent = f;
+        }
+    </script>
+
+</body>
+</html>
